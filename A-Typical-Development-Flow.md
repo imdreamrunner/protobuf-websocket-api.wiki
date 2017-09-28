@@ -75,7 +75,7 @@ export function login(request: schema.org.simple.api.ILoginRequest): schema.org.
 Run the following script inside the server application. It will generate a file `./src/server.ts` and a folder `./client-sdk`.
 
 ```bash
-pwa generate-schema ./path-to-the-protobuf-folder/
+pwa generate-code
 ```
 
 `./src/server.ts` has the necessary endpoint definitions for your API server. You can now create a WebSocket server by the following script.
