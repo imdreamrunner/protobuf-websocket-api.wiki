@@ -91,8 +91,6 @@ handleRequest(server);
 console.log(`WebSocket server started at port ${port}.`);
 ```
 
-`./client-sdk` has the API endpoints for client application generated. Copy the content of the folder to the `./src` folder at your client application. You may simply use the API by using them.
-
 # Call the API
 
 In your client application, you can perform an API call by the following code
